@@ -53,6 +53,12 @@
 
 ▶ 若上方播放器不显示，点这里：[demo.mp4](docs/video/demo.mp4)（1 分 35 秒：探索 → 取证 → 推理 → 结局 → 杀进程后重启恢复）
 
+<a href="docs/video/demo.mp4"><img src="docs/video/demo-cover.jpg" width="300" alt="运行录屏封面：结局一·焊点"></a>
+
+下面是录屏中的一个片段（推理台提交 → 进入结局一）：
+
+<img src="docs/video/demo-preview.gif" width="300" alt="录屏片段：推理提交到结局">
+
 ## 单元测试
 
 `entry/src/ohosTest/ets/test/GameLogic.test.ets`，6 条用例覆盖正常 / 边界 / 异常，在 API 26 模拟器上实测全部通过：
