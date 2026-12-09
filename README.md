@@ -49,13 +49,7 @@
 
 ## 运行录屏
 
-<a href="docs/video/demo.mp4"><img src="docs/video/demo-cover.jpg" width="300" alt="运行录屏封面：结局一·焊点"></a>
-
-▶ **[点击封面播放完整录屏](docs/video/demo.mp4)** —— 1 分 35 秒，含 探索 → 取证 → 推理 → 结局 → 杀进程后重启恢复
-
-下面是录屏中的一个片段（推理台提交 → 进入结局一）：
-
-<img src="docs/video/demo-preview.gif" width="300" alt="录屏片段：推理提交到结局">
+▶ **[demo.mp4](docs/video/demo.mp4)**（1 分 35 秒：探索 → 取证 → 推理 → 结局 → 杀进程后重启恢复）
 
 ## 单元测试
 
