@@ -49,7 +49,9 @@
 
 ## 运行录屏
 
-▶ **[demo.mp4](docs/video/demo.mp4)**（1 分 35 秒：探索 → 取证 → 推理 → 结局 → 杀进程后重启恢复）
+<video src="https://github.com/Nekozhe/EchoArchive/raw/main/docs/video/demo.mp4" controls width="320"></video>
+
+▶ 若上方播放器不显示，点这里：[demo.mp4](docs/video/demo.mp4)（1 分 35 秒：探索 → 取证 → 推理 → 结局 → 杀进程后重启恢复）
 
 ## 单元测试
 
